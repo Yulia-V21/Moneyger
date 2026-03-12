@@ -1,4 +1,17 @@
-.cards_info {
-    width: 50%;
-    
-}
+
+    .cards_info {
+        display: flex;
+        gap: 20px;
+        width: 70%;
+      }
+      
+      .slider-wrapper {
+        flex: 1;
+        min-width: 0; /* Ключевое свойство! */
+        width: 100%;
+      }
+      
+      .cards_stats {
+        width: 200px; /* или нужная ширина */
+        flex-shrink: 0;
+      }

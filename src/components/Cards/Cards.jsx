@@ -6,7 +6,7 @@ const Cards = () => {
     <div className="cards">
       <h4 className="cards_title">Cards</h4>
       <div className="cards_info">
-        <div>
+      <div className="slider-wrapper">
           <SimpleSlider />
         </div>
         <div>
