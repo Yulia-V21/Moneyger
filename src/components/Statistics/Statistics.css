@@ -1,0 +1,31 @@
+.statistics {
+    padding: 10px;
+    margin: 10px;
+  width: 40%;
+  background-color: aliceblue;
+  border-radius: 10px;
+  box-shadow: 0 0 6px 2px #a5a5a5;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.statistics_title {
+    font-size: 18px;
+    padding: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif, Geneva, Tahoma, sans-serif;
+}
+.statistics_block {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.statistics_progress {
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.statistics_img {
+    width: 10%;
+    border-radius: 10px;
+}

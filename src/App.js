@@ -1,6 +1,7 @@
 import Menu from "../src/components/Menu/Menu";
 import Header from "../src/components/Header/Header";
 import Cards from "./components/Cards/Cards";
+import Statistics from "./components/Statistics/Statistics";
 import "./App.css";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <div className="app_header_bottom">
           <Cards />
         </div>
+        <Statistics />
       </div>
     </div>
   );
