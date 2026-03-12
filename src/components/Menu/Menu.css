@@ -1,0 +1,22 @@
+.menu_list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+        padding: 10px;
+}
+.menu_list li {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+
+}
+.menu_list li:hover {
+cursor: pointer;
+    font-size: 18px;
+    color: rgb(3, 65, 14);
+}
+.logo {
+    width: 40%;
+}

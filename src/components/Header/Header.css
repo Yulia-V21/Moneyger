@@ -1,0 +1,34 @@
+.header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.header_context {
+  display: flex;
+  gap: 15px;
+}
+.header_list {
+    list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header_person {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header_person_info {
+  margin: 0;
+  
+}
+.header_person_info h4,
+.header_person_info span {
+     margin: 0;
+  padding: 0;
+}
+.header_person_img {
+    width: 36px;
+    height: 38px;
+}

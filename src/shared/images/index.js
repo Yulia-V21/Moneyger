@@ -1,0 +1,11 @@
+export { default as person } from "./person.png";
+export { default as person_bell } from "./person_bell.png";
+export { default as person_mail } from "./person_mail.png";
+export { default as logo } from "./logo.png";
+export { default as ico_1 } from "./menu_i_1.png";
+export { default as ico_2 } from "./menu_i_2.png";
+export { default as ico_3 } from "./menu_i_3.png";
+export { default as ico_4 } from "./menu_i_4.png";
+export { default as ico_5 } from "./menu_i_5.png";
+export { default as ico_6 } from "./menu_i_6.png";
+export { default as card } from "./card.png";
